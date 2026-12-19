@@ -2,7 +2,7 @@
   "last_checked_day": "2026-12-20",
   "sources": {
     "images": {
-      "cursor": "289a5d4f2ddd352d5ef852db15fc66215a80530d",
+      "cursor": "cbdfde535aad98dc4e968ee081aaf3b82a8fcb46",
       "history_path": "",
       "identity": "commit-path",
       "path": "trigger_imgs",
@@ -15,12 +15,12 @@
       }
     },
     "text": {
-      "cursor": "289a5d4f2ddd352d5ef852db15fc66215a80530d",
+      "cursor": "cbdfde535aad98dc4e968ee081aaf3b82a8fcb46",
       "history_path": "",
       "path": "trigger_text.md",
       "repository": "fivsevn/fivsevn-flux",
       "verification_commits": [
-        "289a5d4f2ddd352d5ef852db15fc66215a80530d"
+        "dab95494363dfcdab24422daf7b16c54a8b928ff"
       ]
     }
   },
